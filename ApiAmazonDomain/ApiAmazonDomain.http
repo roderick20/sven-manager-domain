@@ -1,0 +1,6 @@
+@ApiAmazonDomain_HostAddress = http://localhost:5038
+
+GET {{ApiAmazonDomain_HostAddress}}/swagger/
+Accept: application/json
+
+###

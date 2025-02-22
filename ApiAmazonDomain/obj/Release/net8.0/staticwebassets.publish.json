@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "4SGlb3Df5OzFLWW7X5GvTa9YVnIeDrXMwpTRUSj3o0o=",
+  "Source": "ApiAmazonDomain",
+  "BasePath": "_content/ApiAmazonDomain",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
