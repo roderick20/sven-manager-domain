@@ -1,33 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\",
+  "WorkspaceRootPath": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\agilex-sven\\apiamazondomain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\agilex-sven\\apiamazondomain\\controllers\\addsubdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\sven-manager-domain\\apiamazondomain\\controllers\\addsubdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:controllers\\addsubdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\agilex-sven\\apiamazondomain\\controllers\\listdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\sven-manager-domain\\apiamazondomain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\sven-manager-domain\\apiamazondomain\\controllers\\listdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:controllers\\listdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\agilex-sven\\apiamazondomain\\controllers\\deletesubdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\sven-manager-domain\\apiamazondomain\\controllers\\deletesubdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:controllers\\deletesubdomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\agilex-sven\\apiamazondomain\\controllers\\deletedomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\sven-manager-domain\\apiamazondomain\\controllers\\deletedomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:controllers\\deletedomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\agilex-sven\\apiamazondomain\\controllers\\adddomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\sven-manager-domain\\apiamazondomain\\controllers\\adddomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:controllers\\adddomaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\agilex-sven\\apiamazondomain\\apiamazondomain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "AbsoluteMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|c:\\github\\sven-manager-domain\\apiamazondomain\\apiamazondomain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{B62D7D39-6632-4346-B59E-864AB79BD798}|ApiAmazonDomain.csproj|solutionrelative:apiamazondomain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
@@ -38,17 +38,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Program.cs",
+              "DocumentMoniker": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Program.cs",
+              "ToolTip": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAACsAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-12-31T17:05:06.209Z",
               "EditorCaption": ""
@@ -57,24 +57,23 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "AddDomainController.cs",
-              "DocumentMoniker": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\AddDomainController.cs",
+              "DocumentMoniker": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\AddDomainController.cs",
               "RelativeDocumentMoniker": "Controllers\\AddDomainController.cs",
-              "ToolTip": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\AddDomainController.cs",
+              "ToolTip": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\AddDomainController.cs",
               "RelativeToolTip": "Controllers\\AddDomainController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-31T13:19:57.507Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-31T13:19:57.507Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "AddSubDomainController.cs",
-              "DocumentMoniker": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\AddSubDomainController.cs",
+              "DocumentMoniker": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\AddSubDomainController.cs",
               "RelativeDocumentMoniker": "Controllers\\AddSubDomainController.cs",
-              "ToolTip": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\AddSubDomainController.cs",
+              "ToolTip": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\AddSubDomainController.cs",
               "RelativeToolTip": "Controllers\\AddSubDomainController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-12-31T13:20:23.887Z",
               "EditorCaption": ""
@@ -83,52 +82,48 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "DeleteDomainController.cs",
-              "DocumentMoniker": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\DeleteDomainController.cs",
+              "DocumentMoniker": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\DeleteDomainController.cs",
               "RelativeDocumentMoniker": "Controllers\\DeleteDomainController.cs",
-              "ToolTip": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\DeleteDomainController.cs",
+              "ToolTip": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\DeleteDomainController.cs",
               "RelativeToolTip": "Controllers\\DeleteDomainController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-31T13:20:33.51Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-31T13:20:33.51Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "DeleteSubDomainController.cs",
-              "DocumentMoniker": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\DeleteSubDomainController.cs",
+              "DocumentMoniker": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\DeleteSubDomainController.cs",
               "RelativeDocumentMoniker": "Controllers\\DeleteSubDomainController.cs",
-              "ToolTip": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\DeleteSubDomainController.cs",
+              "ToolTip": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\DeleteSubDomainController.cs",
               "RelativeToolTip": "Controllers\\DeleteSubDomainController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-31T13:20:37.79Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-31T13:20:37.79Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "ListDomainController.cs",
-              "DocumentMoniker": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\ListDomainController.cs",
+              "DocumentMoniker": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\ListDomainController.cs",
               "RelativeDocumentMoniker": "Controllers\\ListDomainController.cs",
-              "ToolTip": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\Controllers\\ListDomainController.cs",
+              "ToolTip": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\Controllers\\ListDomainController.cs",
               "RelativeToolTip": "Controllers\\ListDomainController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-31T13:20:50.157Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-31T13:20:50.157Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "ApiAmazonDomain",
-              "DocumentMoniker": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
+              "DocumentMoniker": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
               "RelativeDocumentMoniker": "ApiAmazonDomain.csproj",
-              "ToolTip": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
+              "ToolTip": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
               "RelativeToolTip": "ApiAmazonDomain.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2024-12-31T17:10:40.972Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-31T17:10:40.972Z"
             }
           ]
         }

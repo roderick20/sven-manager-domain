@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ZisaBCuJXwE=",
+  "dgSpecHash": "GNCDoLI1kkw=",
   "success": true,
-  "projectFilePath": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
+  "projectFilePath": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\roder\\.nuget\\packages\\awssdk.core\\3.7.303.10\\awssdk.core.3.7.303.10.nupkg.sha512",
     "C:\\Users\\roder\\.nuget\\packages\\awssdk.route53\\3.7.302.37\\awssdk.route53.3.7.302.37.nupkg.sha512",

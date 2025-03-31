@@ -8,13 +8,18 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace ApiAmazonDomain.Controllers
 {
+    public class SubDomainRequest
+    {
+        public string SubSite { get; set; }
+    }
+
     [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class AddSubDomainController : ControllerBase
     {
         [HttpPost]
-        public async Task<string> Post(string SubSite)
+        public async Task<IActionResult> Post([FromBody] SubDomainRequest request)
         {
             try
             {
@@ -22,7 +27,7 @@ namespace ApiAmazonDomain.Controllers
                 AmazonRoute53Client route53Client = new AmazonRoute53Client(credentials, RegionEndpoint.USEast1);
                 ResourceRecordSet recordSet = new ResourceRecordSet
                 {
-                    Name = SubSite.ToLower() + ".sven.pe",
+                    Name = request.SubSite.ToLower() + ".sven.pe",
                     TTL = 60L,
                     Type = RRType.A,
                     ResourceRecords = new List<ResourceRecord>
@@ -70,9 +75,10 @@ namespace ApiAmazonDomain.Controllers
             }
             catch (Exception ex)
             {
-                return ex.Message;
+                //return ex.Message;
+                return BadRequest(ex.Message);
             }
-            return "OK";
+            return Ok(new { status = true });
         }
     }
 }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\ApiAmazonDomain.csproj": {}
+    "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\ApiAmazonDomain.csproj": {}
   },
   "projects": {
-    "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\ApiAmazonDomain.csproj": {
+    "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\ApiAmazonDomain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
+        "projectUniqueName": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
         "projectName": "ApiAmazonDomain",
-        "projectPath": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
+        "projectPath": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\ApiAmazonDomain.csproj",
         "packagesPath": "C:\\Users\\roder\\.nuget\\packages\\",
-        "outputPath": "C:\\GitHub\\agilex-sven\\ApiAmazonDomain\\obj\\",
+        "outputPath": "C:\\GitHub\\sven-manager-domain\\ApiAmazonDomain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

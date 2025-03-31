@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiAmazonDomain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+46a193041b7192bab6ace76efe9fb5244bfa24b8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+369a477a11cd5657db3e2daf1fc5284de3328b49")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiAmazonDomain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiAmazonDomain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
